@@ -11,4 +11,5 @@ public interface MyArrayListTAD {
         int find(int item);
         int get(int i);
         void set(int i);
+        void display();
 }
